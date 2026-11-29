@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Site build
+site/
+
+# Lab outputs: checkpoints, evidence logs, local secrets
+artifacts/
+evidence/
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.jsonl
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
