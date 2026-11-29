@@ -1,0 +1,67 @@
+site_name: Prompt and Circumstance
+site_description: Learn how LLMs work, why they break, and how to secure them.
+site_url: https://bbartik.github.io/prompt-and-circumstance/
+repo_url: https://github.com/bbartik/prompt-and-circumstance
+repo_name: bbartik/prompt-and-circumstance
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  icon:
+    logo: material/school-outline
+    repo: fontawesome/brands/github
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle: { icon: material/brightness-7, name: Switch to dark mode }
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle: { icon: material/brightness-4, name: Switch to light mode }
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - content.code.copy
+    - content.tabs.link
+    - search.highlight
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Curriculum: curriculum.md
+  - Modules:
+      - 01 · Tokens:
+          - How it works: modules/01-tokens/index.md
+          - How it breaks: modules/01-tokens/breaks.md
+          - How to secure it: modules/01-tokens/secure.md
+      - 02 · Embeddings & attention:
+          - How it works: modules/02-attention/index.md
+          - How it breaks: modules/02-attention/breaks.md
+          - How to secure it: modules/02-attention/secure.md
+  - Field notes:
+      - field-notes/index.md
+      - Tiny transformer lab: field-notes/tiny-transformer.md
+  - Reference:
+      - Lab server: reference/lab-server.md
+      - Study paths: reference/study-paths.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed: { alternate_style: true }
+  - pymdownx.highlight: { anchor_linenums: true }
+  - pymdownx.inlinehilite
+
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/pac-core.js
+  - javascripts/tiny-transformer.js
+  - javascripts/pac-widgets.js

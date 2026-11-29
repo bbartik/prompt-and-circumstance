@@ -1,0 +1,40 @@
+:root { --pac-accent-rgb: 124, 77, 255; }
+[data-md-color-scheme="slate"] { --pac-accent-rgb: 179, 136, 255; }
+
+.pac-widget {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+  padding: 0.8rem 1rem;
+  margin: 1rem 0;
+}
+.pac-input { width: 100%; font-family: var(--md-code-font-family); font-size: 0.8rem; padding: 0.4rem; box-sizing: border-box; }
+.pac-widget input, .pac-widget select, .pac-widget textarea {
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 4px;
+}
+.pac-controls { margin: 0.5rem 0; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; font-size: 0.75rem; }
+.pac-controls .md-button, .pac-labserver-row .md-button { font-size: 0.65rem; padding: 0.2em 0.8em; margin: 0; }
+.pac-chips { display: flex; flex-wrap: wrap; gap: 3px; margin: 0.6rem 0; }
+.pac-chip {
+  font-family: var(--md-code-font-family); font-size: 0.72rem;
+  padding: 1px 5px; border-radius: 3px; white-space: pre;
+  background: var(--md-code-bg-color);
+}
+.pac-chip.c0 { background: #e3f2fd; } .pac-chip.c1 { background: #fce4ec; } .pac-chip.c2 { background: #e8f5e9; }
+.pac-chip.c3 { background: #fff3e0; } .pac-chip.c4 { background: #ede7f6; } .pac-chip.c5 { background: #e0f7fa; }
+[data-md-color-scheme="slate"] .pac-chip[class*=" c"] { color: #111; }
+.pac-chip.pac-unk { background: #ef5350; color: #fff; }
+.pac-chip.pac-late { background: #ffa726; color: #111; }
+.pac-stats, .pac-legend { font-size: 0.72rem; color: var(--md-default-fg-color--light); }
+.pac-status.ok { color: #2e7d32; } .pac-status.warn { color: #ef6c00; } .pac-status.off { color: #9e9e9e; }
+.pac-labserver-row { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; font-size: 0.75rem; }
+.pac-meter { height: 10px; background: var(--md-default-fg-color--lightest); border-radius: 5px; overflow: hidden; }
+.pac-meter-fill { height: 100%; transition: width 0.2s; }
+.pac-meter-fill.good { background: #43a047; } .pac-meter-fill.bad { background: #e53935; }
+.pac-block { color: #e53935; font-weight: 700; } .pac-pass { color: #43a047; }
+.pac-heat { overflow-x: auto; }
+.md-typeset .pac-heat-table { display: table; width: auto;  font-size: 0.65rem; border-collapse: collapse; }
+.md-typeset .pac-heat-table td { padding: 0;  width: 2.6em; height: 2em; text-align: center; border: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .pac-heat-table th { font-size: 0.65rem;  font-weight: 500; padding: 0 4px; }
